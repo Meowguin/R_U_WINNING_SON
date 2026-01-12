@@ -1,0 +1,54 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+out/
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+moc_*.h
+ui_*.h
+*.qrc.cpp
+
+# Visual Studio Code
+.vscode/
+.vs/
+*.code-workspace
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+*.user
+*.pro.user*
+
+# CMake
+CMakeLists.txt.user
+CMakeUserPresets.json
+CMakeSettings.json
+
+# OS specific files
+.DS_Store
+Thumbs.db
+.directory
+*.swp
+
+# Compiler output
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+
+# Runtime files
+*.log
+*.db
+*.db-journal
+
+# User files
+PREPARATION_REPORT.md
+QUICK_START.md
+INDEX.md
